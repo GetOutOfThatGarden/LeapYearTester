@@ -19,9 +19,3 @@ def leap_year(year):
     else:
         return False
 ```
-
----
-
-Free and open source. If it helped you, a ⭐ helps others find it - or support the work:
-
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/GetOutOfThatGarden)
